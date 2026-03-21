@@ -26,7 +26,7 @@
 
 ###
 
-<p align="left">I'm Muskaan from Bangalore, India.<br><br>* 💻 Final-year engineering student interested in Data Analytics and Machine Learning<br>* 📊 Skilled in Power BI, SQL, Python, C++, and data visualization<br>* 📚 Currently learning Machine Learning, advanced SQL, and data analysis techniques<br>* ⚡ In my free time I practice DSA, explore datasets, and build data visualizations to strengthen my analytical thinking</p>
+<p align="left">I'm Muskaan from Bangalore, India.<br><br>* 💻 Final-year engineering student interested in Data Analytics and Machine Learning<br>* 📊 Skilled in Power BI, SQL, Python, C++, and data visualization<br>* 📚 Currently learning Machine Learning, advanced SQL, and data analysis techniques<br>* 
 
 ###
 
